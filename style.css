@@ -1,0 +1,16 @@
+<h1>My Portfolio</h1>
+colgroup {
+    background-color: #f1f1f1;
+    border: 1px solid #ccc;
+}   
+h2 {
+    color: #ff0000;
+    font-family: Arial, sans-serif;
+    image size: width: 10px; 
+    height: 25px;
+    max-width: 15px;
+    max-height: 30px;
+    ::-webkit-progress-inner-element {
+        background-color: #00ff00;
+    }
+}
